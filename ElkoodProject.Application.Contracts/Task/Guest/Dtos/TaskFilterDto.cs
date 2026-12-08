@@ -4,13 +4,13 @@ using ElkoodProject.Domain.Tasks.Models;
 
 public class TaskFilterDto
 {
-    public string Name { get; set; } = default!;
+    public string? Name { get; set; }
 
-    public int DiedLineInHours { get; set; }
+    public int? DiedLineInHours { get; set; }
 
-    public TaskStatus Status { get; set; }
+    public TaskStatus? Status { get; set; }
 
-    public TaskCategory Category { get; set; }
+    public TaskCategory? Category { get; set; }
 
-    public int Priority { get; set; }
+    public int? Priority { get; set; }
 }
